@@ -7,11 +7,165 @@
     <link rel="stylesheet" href="assets/styles/normalize.css" />
     <link rel="stylesheet" href="assets/styles/styles.css">
     <link rel="stylesheet" href="assets/styles/reset.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&display=swap" rel="stylesheet">
     <script type="module" src="assets/scripts/script.js"></script>
+    <script src="https://kit.fontawesome.com/7d9104d22a.js" crossorigin="anonymous"></script>
   </head>
   <body>
-    <main>
-      
+    <header class="mobile-header">
+
+      <div class="mobile-logo">
+          <div class="mobile-logo-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h2>Smart<span class="logo-red-text">POS</span></h2>
+      </div>
+  
+      <div class="mobile-user">
+          <div class="mobile-notification">
+              <span><i class="fa-regular fa-bell"></i></span>
+              <small>3</small>
+          </div>
+          <div class="mobile-avatar">
+            <img src="./assets/images/avatar-theresa.svg" alt="Theresa">
+          </div>
+      </div>
+  
+  </header>
+  <div class="mobile-search">
+    <span>⌕</span>
+    <input type="text" placeholder="Search...">
+  </div>
+  <div class="mobile-breadcrumb">
+
+    <button class="mobile-back"><i class="fa-solid fa-left-long"></i></button>
+
+    <div class="breadcrumb-text">
+        <span>Food & Drinks</span>
+        <span class="breadcrumb-arrow">›</span>
+        <strong>Burgers</strong>
+    </div>
+
+  </div>
+  <div class="app-container">
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-briefcase"></i></span>
+            <h2>Smart<span class="logo-red-text">POS</span></h2>
+        </div>
+        <nav class="navigation">
+            <a href="#" class="nav-item"><i class="fa-solid fa-grip"></i> Dashboard</a>
+            <a href="#" class="nav-item active"><i class="fa-solid fa-burger"></i> Food & Drinks</a>
+            <a href="#" class="nav-item"><i class="fa-regular fa-message"></i> Messages</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-receipt"></i> Bills</a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-sliders"></i> Settings</a>
+            <p class="nav-label">Other</p>
+            <a href="#" class="nav-item">
+                <i class="fa-regular fa-bell"></i> Notifications
+                <span class="notification-count">3</span>
+            </a>
+
+            <a href="#" class="nav-item"><i class="fa-regular fa-headphones"></i> Support</a>
+        </nav>
+
+        <!-- USER PROFILE -->
+        <div class="profile-card">
+            <div class="profile-avatar">
+              <img src="./assets/images/avatar-theresa.svg" alt="Theresa">
+            </div>
+            <h3>Theresa Webb</h3>
+            <p>Waiter · 4h 56m</p>
+            <button>Open profile</button>
+        </div>
+
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <div class="breadcrumb">
+                <button class="back-button">←</button>
+                <span>Food & Drinks</span>
+                <span>›</span>
+                <strong>Burgers</strong>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" placeholder="Search...">
+            </div>
+
+        </header>
+
+        <section class="page-header">
+            <h1>Burgers <i class="fa-solid fa-burger"></i></h1>
+        </section>
+
+        <section class="products-grid">
+
+            <div class="product-card">
+                <div class="product-image">
+                  <img src="./assets/images/cheeseburger.svg" alt="Cheeseburger">
+                </div>
+                <h3>Cheeseburger</h3>
+                <p class="product-weight">150 g</p>
+                <span class="product-price">$3.50</span>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                  <img src="./assets/images/chicken-deluxe.svg" alt="Chicken-Deluxe">
+                </div>
+                <h3>Chicken-Deluxe</h3>
+                <p class="product-weight">240 g</p>
+                <span class="product-price">$4.25</span>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                  <img src="./assets/images/hamburger.svg" alt="Hamburger">
+                </div>
+                <h3>Hamburger</h3>
+                <p class="product-weight">320 g</p>
+                <span class="product-price">$4.50</span>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                  <img src="./assets/images/big-john.svg" alt="Big-John">
+                </div>
+                <h3>Big John</h3>
+                <p class="product-weight">650 g</p>
+                <span class="product-price">$6.90</span>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                  <img src="./assets/images/spicy-chicken.svg" alt="Spicy-chicken">
+                </div>
+                <h3>Spicy Chicken</h3>
+                <p class="product-weight">340 g</p>
+                <span class="product-price">$4.75</span>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                  <img src="./assets/images/superstars.svg" alt="Superstars">
+                </div>
+                <h3>Superstars</h3>
+                <p class="product-weight">250 g</p>
+                <span class="product-price">$3.90</span>
+            </div>
+
+        </section>
+
     </main>
+
+</div>
   </body>
 </html>
